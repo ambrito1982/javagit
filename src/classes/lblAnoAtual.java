@@ -12,10 +12,7 @@ class lblAnoAtual {
     private void mostrarAnoAtual() {
     int anoAtual = java.time.LocalDate.now().getYear();
     
-    lblAnoAtual.setText(
-
-    lblA
-"Ano atual: " + anoAtual);
+    lblAnoAtual.setText(lblAnoAtual "Ano atual: " + anoAtual);
 }
     
 }
